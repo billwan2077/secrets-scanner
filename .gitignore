@@ -1,0 +1,15 @@
+# 忽略用户本地配置（含自定义客户名、项目代号等敏感信息）
+.secrets-config.yaml
+
+# Python 缓存
+__pycache__/
+*.pyc
+*.pyo
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# 忽略本地测试文件
+test_data/
+*.log
